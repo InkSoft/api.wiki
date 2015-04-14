@@ -1,6 +1,6 @@
 #Welcome to the InkSoft API Wiki.
 
-This API guide and wiki is geared InkSoft customers and their development team to help guide them through integrating InkSoft with another website or application.  InkSoft has many options and API calls so you can use as much or as little of the API as you need to get the end-user experience you're after.
+This API guide and wiki is geared toward InkSoft customers and their development teams to help guide them through integrating InkSoft with another website or application.  InkSoft has many options and API calls so you can use as much or as little of the API as you need to get the end-user experience you're after.
 
 This wiki is intended for example scenarios, walkthroughs, and sample code.  For details on the inputs/outputs of a particular API call, please consult the InkSoft API documentation available in the admin portal.  It is also often helpful to note that the InkSoft design studio communicates with the system via the same API we provide to customers, so you should almost always have a working example for all product, art, design, user, and cart operations you're interested in.  You can watch the API communication between the design studio and the InkSoft backend with your favorite http traffic watcher (we like Chrome's built-in network tools.)
 
