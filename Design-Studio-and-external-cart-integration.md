@@ -1,13 +1,13 @@
 The most common use of the API is to integrate the design studio with a non-InkSoft cart.  This can be a cart you've developed internally, or a third-party cart you're customizing like woocommerce or yahoo's cart.
 
 This is the typical end-user experience and API communication this sort of integration involves:
-1.  User creates their design in the design studio which is embedded on the InkSoft customer's website, goes to "Checkout"
-2.  User is prompted to select sizes and quantities based on InkSoft product data.
-3.  After signing in, creating an account, or choosing to checkout as guest, the user's design is saved, the cart for the user is created, the sizes and styles are added to it, and the cart is assigned a session identifier.
-4.  The user is forwarded to a non-InkSoft page specified in the "CartURL" parameter of the design studio embed code, and the session token, session ID, and user ID are all passed to that page in the URL.
-5.  That non-InkSoft page will use the session information the design studio passed to it to retrieve the design, product, and size selections the user made and display a "View Cart" kind of page.
-6.  The non-InkSoft page will use that information to collect whatever they need from the user and go through their custom process. The non-InkSoft page will use our other cart API calls to set the payment terms, shipping/billing address (if necessary), and shipping method for the cart as the user enters that information.
-7.  Once all the necessary information has been passed to InkSoft via the API, the non-InkSoft page can display a final "review order" page, and when the user places the order, it will call the SaveCartOrder API to place the order in the InkSoft backend.
+1. User creates their design in the design studio which is embedded on the InkSoft customer's website, goes to "Checkout"
+2. User is prompted to select sizes and quantities based on InkSoft product data.
+3. After signing in, creating an account, or choosing to checkout as guest, the user's design is saved, the cart for the user is created, the sizes and styles are added to it, and the cart is assigned a session identifier.
+4. The user is forwarded to a non-InkSoft page specified in the "CartURL" parameter of the design studio embed code, and the session token, session ID, and user ID are all passed to that page in the URL.
+5. That non-InkSoft page will use the session information the design studio passed to it to retrieve the design, product, and size selections the user made and display a "View Cart" kind of page.
+6. The non-InkSoft page will use that information to collect whatever they need from the user and go through their custom process. The non-InkSoft page will use our other cart API calls to set the payment terms, shipping/billing address (if necessary), and shipping method for the cart as the user enters that information.
+7. Once all the necessary information has been passed to InkSoft via the API, the non-InkSoft page can display a final "review order" page, and when the user places the order, it will call the SaveCartOrder API to place the order in the InkSoft backend.
 
 ##Detailed breakdown of API calls and design studio parameters involved in this kind of integration
 1.  For details on how to embed the Design Studio into your existing website, please check our design studio embedding guide.  Once the design studio is embedded, you may need to change some of the default parameters you pass to it based on who the user is or how they navigated to the design studio.  
