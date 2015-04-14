@@ -11,4 +11,4 @@ At InkSoft, we find that some customers want to use our design studio, but don't
 3.  Embed the Design Studio and forward to an external cart/application right after the design is saved.  This solution is for users who do not want the design studio to ask for any information other than what's required to save the design.  Once the design is saved, the design studio will forward the user to an external page with no information other than the design ID, which can be used in subsequent API calls.
 
 ##Reference pages
-*InkSoft Design Studio embed code option detailed explanation.
+* InkSoft Design Studio embed code option detailed explanation.
