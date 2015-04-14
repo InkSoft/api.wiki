@@ -1,6 +1,7 @@
 The most common use of the API is to integrate the design studio with a non-InkSoft cart.  This can be a cart you've developed internally, or a third-party cart you're customizing like woocommerce or yahoo's cart.
 
 This is the typical end-user experience and API communication this sort of integration involves:
+
 1. User creates their design in the design studio which is embedded on the InkSoft customer's website, goes to "Checkout"
 
 2. User is prompted to select sizes and quantities based on InkSoft product data.
