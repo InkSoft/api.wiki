@@ -2,7 +2,7 @@
 
 This API guide and wiki is geared InkSoft customers and their development team to help guide them through integrating InkSoft with another website or application.  InkSoft has many options and API calls so you can use as much or as little of the API as you need to get the end-user experience you're after.
 
-This wiki is intended for example scenarios and sample code.  For details on the inputs/outputs of a particular API call, please consult the InkSoft API documentation available in the admin portal.  It is also often helpful to note that the InkSoft design studio communicates with the system via the same API we provide to customers, so you should almost always have a working example for all product, art, design, user, and cart operations you're interessted in.  You can watch the API communication between the design studio and the InkSoft backend with your favorite http traffic watcher (we like Chrome's built-in network tools.)
+This wiki is intended for example scenarios, walkthroughs, and sample code.  For details on the inputs/outputs of a particular API call, please consult the InkSoft API documentation available in the admin portal.  It is also often helpful to note that the InkSoft design studio communicates with the system via the same API we provide to customers, so you should almost always have a working example for all product, art, design, user, and cart operations you're interested in.  You can watch the API communication between the design studio and the InkSoft backend with your favorite http traffic watcher (we like Chrome's built-in network tools.)
 
 ##Common InkSoft Design Studio integration approaches
 At InkSoft, we find that some customers want to use our design studio, but don't want to use any of the InkSoft templates out of the box.  They may want their own product pages, art pages, or a unique shopping cart solution.  There are three common solutions to integrating the InkSoft design studio with a non-InkSoft site.
@@ -14,3 +14,6 @@ At InkSoft, we find that some customers want to use our design studio, but don't
 
 ##Reference pages
 * [InkSoft Design Studio embed code option detailed explanation](https://github.com/InkSoft/api/wiki/Design-Studio-Parameters).
+* [How to add a custom product catalog to your site](https://github.com/InkSoft/api/wiki/Custom-product-&-catalog-pages)
+* [How to add a custom design template catalog to your site](https://github.com/InkSoft/api/wiki/Custom-design-&-design-category-pages)
+* [How to add a custom clip art catalog to your site](https://github.com/InkSoft/api/wiki/Custom-clip-art-&-clip-art-category-pages)
