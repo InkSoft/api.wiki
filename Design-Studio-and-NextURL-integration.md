@@ -4,7 +4,7 @@ Some InkSoft customers may have a more complex custom e-commerce and order fulfi
 
 The first integration point is the design studio parameter "NextURL".  Using NextURL, you can tell the design studio to forward to a URL of your choosing immediately after the user saves their design.  The design studio will look for the string "designID=0" in NextURL and at runtime it will be replaced with the correct design ID so your page can extract it from the query string.
 
-The next integration point is the GetDesign API call.  This call is mostly used for advanced rendering inside the design studio, but you can use it as a simple way to get the product and style (color) IDs that the user saved their custom design on.  From there you can use GetProduct or an internal lookup table to find the corresponding product in your system and guide the user through the checkout process.
+The next integration point is the GetDesignSummary API call (http://stores.inksoft.com/GetDesignSummary/{{YourStoreID}}/{{Design ID}}).  This call allows you to get the images and metadata for the design the user saved.
 
 NextURL is also a great way to offer a "Edit this design" feature, where you may be on a page that displays the user's selected products and designs and they would like to change something.  You can open up the design studio with all the information you'll need to track the user in cookies or in NextURL, then when the user is done saving you will be passed a new design ID for your own internal processing.
 
