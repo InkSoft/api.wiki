@@ -28,11 +28,10 @@ This is the typical end-user experience and API communication this sort of integ
     - *Design Studio Parameters*:  
         * EnableAddToCart should be set to "true" to enable the "Checkout" button in the design studio.
 3.  Again, all the steps here are determined by InkSoft product data.  No API calls necessary yet.
-4.  The CartURL design studio parameter is the key to these kinds of integrations.  Before forwarding to CartURL, the design studio adds all the product and art selections to the InkSoft cart.  Then it processes the CartURL, looking for the strings "{{SessionToken}}", "{{SessionID}}", and "{{UserID}}", replaces them with the corresponding "live" values, then uses javascript's top.location.href to forward the user to the URL.  
+4.  The CartURL design studio parameter is the key to these kinds of integrations.  Before forwarding to CartURL, the design studio adds all the product and art selections to the InkSoft cart.  Then it processes the CartURL, looking for the strings "{{SessionToken}}", "{{SessionID}}", and "{{UserID}}", replaces them with the corresponding "live" values, then uses javascript's to forward the user to the URL.  
     - *API calls*:  None  
     - *Design Studio Parameters*:  
         * An example CartURL would look something like: "http://yourdomain.com/yourviewcartpage.php?SessionID={{SessionID}}&SessionToken={{SessionToken}}&UserID={{UserID}}"
-        * Remember to consider the fact that the Design Studio is usually embedded using an iframe, so you'll need to ensure that the parameter "DesignerLocation" is set to a subdomain of the domain of your hosting page so it will have permission to forward to the next page.
 5.  For this step, you just want to make sure that you are properly extracting the user's information from the CartURL and associating them with the user for subsequent calls.
     - *API calls*:    
         * The most important API call to use here is GetCart.  This will allow you to retrieve all the cart information including design, image URL of the design on the product, selected styles and sizes, names and numbers, as well as pricing.  You should be able to construct a cart page with all the same information that you see on a standard InkSoft or the Design Studio's built-in cart page.
